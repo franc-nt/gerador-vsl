@@ -1,0 +1,22 @@
+{
+  "name": "vsl-karaoke",
+  "version": "1.0.0",
+  "description": "VSL com legendas karaokê usando Remotion",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render src/index.tsx VSL --codec h264 --quality 90",
+    "preview": "remotion preview src/index.tsx"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.448",
+    "@remotion/cli": "4.0.448",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "4.0.448"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0",
+    "typescript": "^5.0.0"
+  }
+}
